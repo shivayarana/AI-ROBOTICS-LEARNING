@@ -1,0 +1,13 @@
+name = input("Enter your name:")
+age  = int(input("Enter your age:"))
+city = input("Enter your city:")
+course = input("Enter your course:")
+careerGoal = input("Enter your career Goal:")
+
+print("****PERSONAL INFORMATION****")
+print(f"My name is {name},")
+print(f"My age is {age},")
+print(f"I am belongs to {city},")
+print(f"I am pursuing {course},")
+print(f"My career goal is to become  {careerGoal}")
+print("thank you")
